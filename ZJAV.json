@@ -157,7 +157,7 @@
 {"key":"豆瓣(切)","name":"豆瓣","type":1,"api":"https://caiji.dbzy5.com/api.php/provide/vod/at/josn/","searchable":1,"quickSearch":1,"categories": ["伦理片"]},
 {"key":"自行搭建的 cms","name":"如意cms","type":1,"api":"https://cj.rycjapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"categories": ["伦理片"]},
 {"key":"如意资源","name":"如意资源(切)","type":1,"api":"https://cj.rycjapi.com/api.php/provide/vod/?ac=list","searchable":1,"quickSearch":1,"categories": ["伦理片"]},
-{"key":"暴风资源","name":"暴风资源(切)","type":1,"api":"https://bfzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"categories": ["理论片","福利","AI漫剧"]},
+{"key":"暴风资源","name":"暴风资源(切)","type":1,"api":"https://apibfzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"categories": ["理论片","福利","AI漫剧"]},
 {"key":"优质资源","name":"优质资源(切)","type":1,"api":"https://api.yyzy-tv.vip/inc/apijson.php?ac=list","searchable":1,"quickSearch":1,"categories": ["倫理片","福利"]},
 {"key":"飘零资源","name":"飘零资源(切)","type":1,"api":"https://p2100.net/api.php/provide/vod/","searchable":1,"quickSearch":1,"categories": ["理论片","邵氏大片"]},
 {"key":"索尼资源","name":"索尼资源(切)","type":1,"api":"https://suoniapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"categories": ["伦理","港台三级","韩国伦理","西方伦理","日本伦理","两性课堂","写真热舞"]},
